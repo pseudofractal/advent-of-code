@@ -1,0 +1,19 @@
+# Lean and Lake
+.lake/
+*.olean
+*.ilean
+
+# Nix and direnv
+.direnv/
+result
+result-*
+
+# Advent of Code
+inputs/
+.env
+.session
+
+# Editor files
+*.swp
+*.swo
+/.lake
