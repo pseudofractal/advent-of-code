@@ -22,6 +22,7 @@
         devShells.default = pkgs.mkShell {
           packages = with pkgs; [
             lean4
+            julia
             just
             hyperfine
             (python3.withPackages (ps: [

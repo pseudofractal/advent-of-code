@@ -30,6 +30,10 @@ day-run n input="input.txt":
     @cd "{{days}}/{{n}}" && lake env lean --run Main.lean "{{input}}"
 
 [private]
+day-julia n input="input.txt":
+    @cd "{{days}}/{{n}}" && julia --project="{{justfile_directory()}}" main.jl "{{input}}"
+
+[private]
 day-check n:
     @cd "{{days}}/{{n}}" && lake env lean Main.lean
 
