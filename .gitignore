@@ -10,6 +10,8 @@ result-*
 
 # Advent of Code
 inputs/
+AdventOfCode/Days/*/input.txt
+AdventOfCode/Days/*/examples/
 .env
 .session
 
